@@ -76,6 +76,7 @@ The following is a curated list of research, projects, and works related to the 
 
 | Title | Date | Links |
 | :--- | :--- | :--- |
+| Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | 23rd Oct 2026 | [arXiv](https://arxiv.org/abs/2610.32177)<br>[Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)<br>[GitHub](https://github.com/neuroailab/psi-0.6) |
 | Odyssey-3 | 15th Sep 2026 | [Tweet](https://x.com/odysseyml/status/2099900067356586276?s=20)<br>[Blog](https://odyssey.systems/introducing-odyssey-3) |
 | Atlas: A World Model for Spatial Intelligence | 1st Sep 2026 | [Tweet](https://x.com/theworldlabs/status/2094839756329041984?s=20)<br>[Blog](https://www.worldlabs.ai/blog/atlas) |
 | Solaris (Interface WM) | 31st Aug 2026 | [Tweet](https://x.com/runwayml/status/2094463070466646019?s=20)<br>[Blog](https://runway.com/news/research/introducing-solaris) |
